@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\Users\\PC\\projects\\Smart_Care_new\\backend\\logs\\.b137d1695f77103a2d862f12185db4a464b9d51b-audit.json",
+    "files": [
+        {
+            "date": 1761855961651,
+            "name": "C:\\Users\\PC\\projects\\Smart_Care_new\\backend\\logs\\error-2025-10-30.log",
+            "hash": "bf10863f87f79cf09b62bd0d61d3c704dc334992d14f1d923ab9fdcea216f149"
+        },
+        {
+            "date": 1761862458620,
+            "name": "C:\\Users\\PC\\projects\\Smart_Care_new\\backend\\logs\\error-2025-10-31.log",
+            "hash": "1c50eff51433a7ba8693ce5325348e7f214ed1fcca263a427dc8d35c0f79ad9c"
+        }
+    ],
+    "hashType": "sha256"
+}
